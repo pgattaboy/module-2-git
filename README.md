@@ -19,3 +19,15 @@ Part 2: Create and Connect a GitHub Repository
 4. Push your local main branch to GitHub.
 
 ***till now comes from main branch
+
+***from here to the end comes from the feature update branch
+
+Part 3: Create and Work on a New Branch
+-----------------------------------------------------------
+1. Create a new branch named feature-update.
+2. Switch to the feature-update branch.
+3. Do one of the following:
+    ○    Edit README.md and add more details
+          OR
+    ○    Create a new file (e.g., notes.txt) and add some meaningful content.
+4. Stage and commit the changes on the feature-update branch.
